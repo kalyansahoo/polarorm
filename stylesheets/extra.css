@@ -1,0 +1,90 @@
+/* polarorm documentation — custom styles */
+
+/* Slightly larger code blocks for readability */
+.md-typeset code {
+  font-size: 0.85em;
+}
+
+/* Hero section on home page */
+.tx-hero {
+  margin: 2rem 0;
+  padding: 2rem 0;
+}
+
+.tx-hero h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.tx-hero p {
+  font-size: 1.1rem;
+  color: var(--md-default-fg-color--light);
+  margin-bottom: 1.5rem;
+}
+
+/* Feature grid on home page */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+  margin: 2rem 0;
+}
+
+.feature-card {
+  padding: 1.2rem 1.4rem;
+  border-radius: 8px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  background: var(--md-code-bg-color);
+}
+
+.feature-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0.3rem 0;
+}
+
+.feature-card p {
+  font-size: 0.85rem;
+  color: var(--md-default-fg-color--light);
+  margin: 0;
+}
+
+/* Decision tree diagram */
+.decision-tree {
+  font-family: var(--md-code-font);
+  font-size: 0.83rem;
+  background: var(--md-code-bg-color);
+  padding: 1rem 1.4rem;
+  border-radius: 6px;
+  border-left: 4px solid var(--md-primary-fg-color);
+  margin: 1rem 0;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+/* API reference parameter tables */
+.md-typeset table th {
+  white-space: nowrap;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 0.15em 0.6em;
+  font-size: 0.75em;
+  font-weight: 600;
+  border-radius: 4px;
+  background: var(--md-primary-fg-color);
+  color: white;
+  margin-left: 0.4em;
+  vertical-align: middle;
+}
+
+.badge-async {
+  background: #2e7d32;
+}
+
+.badge-chain {
+  background: #1565c0;
+}
